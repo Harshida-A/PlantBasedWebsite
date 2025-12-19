@@ -1,0 +1,144 @@
+/* Whole page */
+.search-page {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Top half with background image */
+.search-top-half {
+  width: 100%;
+  height: 50vh; 
+  background-image: url("https://i.pinimg.com/736x/6e/de/b2/6edeb2af83cefedbbf475e6053fda5c9.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Bottom half */
+.search-bottom-half {
+  background: #ffffff;
+  padding: 40px 10%;
+}
+
+/* Search Box */
+.search-container {
+  position: relative;
+  width: 100%;
+  max-width: 700px;
+}
+.search-box {
+  display: flex;
+  align-items: center;
+  background: #f1f1f1;
+  padding: 12px 20px;
+  border-radius: 999px;
+  transition: all 0.3s ease;
+  cursor: text;
+}
+.search-box.active {
+  background: white;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  transform: scale(1.03);
+}
+.search-icon {
+  font-size: 18px;
+  margin-right: 10px;
+}
+.search-input {
+  border: none;
+  outline: none;
+  background: transparent;
+  width: 100%;
+  font-size: 16px;
+}
+.suggestions {
+  position: absolute;
+  width: 100%;
+  background: white;
+  margin-top: 8px;
+  border-radius: 14px;
+  padding: 10px 0;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+  z-index: 10;
+}
+.suggestion-item {
+  padding: 12px 20px;
+  cursor: pointer;
+}
+.suggestion-item:hover {
+  background: #f7f7f7;
+}
+.no-results {
+  padding: 12px 20px;
+  color: #888;
+}
+
+/* Top Picks */
+.top-picks-box h3, .explore-section h3 {
+  font-size: 2rem;
+  color: #013949;
+  margin-bottom: 20px;
+}
+.top-picks-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+}
+.pick-card {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.pick-card:hover {
+  transform: translateY(-8px) scale(1.05);
+  box-shadow: 0 15px 28px rgba(0,0,0,0.3);
+}
+.pick-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+.pick-card p {
+  padding: 16px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #013949;
+}
+
+/* Explore Slider */
+/* Explore Slider */
+.explore-section {
+  margin-top: 50px;
+}
+.explore-slider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px; /* slightly bigger gap */
+}
+.explore-slider img {
+  width: 500px;   /* increased width */
+  height: 500px;  /* increased height */
+  border-radius: 20px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+.slider-btn {
+  background: #013949;
+  color: white;
+  border: none;
+  padding: 14px 20px; /* bigger button for proportion */
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1.3rem;
+  transition: background 0.3s;
+}
+.slider-btn:hover {
+  background: #02606b;
+}
